@@ -1,0 +1,20 @@
+# Python / virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Outputs that can be regenerated (keep if needed for submission)
+# outputs/figures/
+# outputs/tables/
+outputs/logs/*.log
+
+# Submission archives / temporary files
+*.zip
+*.tmp
